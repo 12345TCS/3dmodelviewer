@@ -103,7 +103,7 @@ const MODEL_CATALOG = {
   1092: "https://miniaturewala-prod-sgp1-assets.sgp1.cdn.digitaloceanspaces.com/readymademiniature/1092.png",
   1093: "https://miniaturewala-prod-sgp1-assets.sgp1.digitaloceanspaces.com/readymademiniature/painting/1093.png",
   1094: "https://miniaturewala-prod-sgp1-assets.sgp1.cdn.digitaloceanspaces.com/readymademiniature/1094.png",
-  1097: "https://miniaturewala-prod-sgp1-assets.sgp1.cdn.digitaloceanspaces.com/readymademiniature/1097.png",
+  1097: "https://miniaturewala-prod-sgp1-assets.sgp1.cdn.digitaloceanspaces.com/readymademiniature/painting/1097.png",
   1108: "https://miniaturewala-prod-sgp1-assets.sgp1.cdn.digitaloceanspaces.com/readymademiniature/1108.png",
 };
 
